@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-Плагины для [JEditor](https://github.com/Integration-Automation/JEDITOR) и
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze). Это репозиторий по умолчанию для их
+Плагины для [JEditor](https://github.com/lightweight-editor/JEDITOR) и
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze). Это репозиторий по умолчанию для их
 *Plugins → Plugin Browser*.
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 Как написать плагин (API, metadata, конфигурации запуска, правила обнаружения):
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
 единое руководство для обоих редакторов.
 
 ## Плагины

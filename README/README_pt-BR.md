@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-Plugins para [JEditor](https://github.com/Integration-Automation/JEDITOR) e
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze). Este é o repositório padrão do
+Plugins para [JEditor](https://github.com/lightweight-editor/JEDITOR) e
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze). Este é o repositório padrão do
 *Plugins → Plugin Browser* de ambos.
 
 <p align="center">
@@ -18,7 +18,7 @@ Plugins para [JEditor](https://github.com/Integration-Automation/JEDITOR) e
 </p>
 
 Como escrever um plugin (API, metadata, configurações de execução, regras de descoberta):
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
 o guia único para os dois editores.
 
 ## Plugins

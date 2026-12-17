@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-Extensions pour [JEditor](https://github.com/Integration-Automation/JEDITOR) et
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze). Il s'agit du dépôt par défaut de
+Extensions pour [JEditor](https://github.com/lightweight-editor/JEDITOR) et
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze). Il s'agit du dépôt par défaut de
 leur *Plugins → Plugin Browser*.
 
 <p align="center">
@@ -18,7 +18,7 @@ leur *Plugins → Plugin Browser*.
 </p>
 
 Comment écrire une extension (API, metadata, configurations d'exécution, règles de détection) :
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
 le guide unique pour les deux éditeurs.
 
 ## Extensions

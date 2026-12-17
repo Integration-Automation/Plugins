@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-[JEditor](https://github.com/Integration-Automation/JEDITOR) と
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze) のプラグイン。両者の *Plugins → Plugin Browser* のデフォルトリポジトリでもあります。
+[JEditor](https://github.com/lightweight-editor/JEDITOR) と
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze) のプラグイン。両者の *Plugins → Plugin Browser* のデフォルトリポジトリでもあります。
 
 <p align="center">
   <a href="../README.md">English</a> ·
@@ -17,7 +17,7 @@
 </p>
 
 プラグインの書き方（API、metadata、実行設定、検出ルール）は、両エディタ共通の
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)** を参照してください。
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)** を参照してください。
 
 ## プラグイン
 
