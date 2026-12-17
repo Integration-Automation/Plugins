@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-Complementos para [JEditor](https://github.com/Integration-Automation/JEDITOR) y
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze). Este es el repositorio
+Complementos para [JEditor](https://github.com/lightweight-editor/JEDITOR) y
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze). Este es el repositorio
 predeterminado de su *Plugins → Plugin Browser*.
 
 <p align="center">
@@ -18,7 +18,7 @@ predeterminado de su *Plugins → Plugin Browser*.
 </p>
 
 Cómo escribir un complemento (API, metadata, configuraciones de ejecución, reglas de detección):
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)**,
 la guía única para ambos editores.
 
 ## Complementos

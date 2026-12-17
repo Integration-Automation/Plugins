@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-[JEditor](https://github.com/Integration-Automation/JEDITOR) 및
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze)용 플러그인이며, 두 편집기의 *Plugins → Plugin Browser* 기본 저장소이기도 합니다.
+[JEditor](https://github.com/lightweight-editor/JEDITOR) 및
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze)용 플러그인이며, 두 편집기의 *Plugins → Plugin Browser* 기본 저장소이기도 합니다.
 
 <p align="center">
   <a href="../README.md">English</a> ·
@@ -17,7 +17,7 @@
 </p>
 
 플러그인 작성 방법(API, metadata, 실행 구성, 검색 규칙)은 두 편집기가 공유하는
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)** 를 참고하세요.
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)** 를 참고하세요.
 
 ## 플러그인
 

@@ -1,7 +1,7 @@
 # IDE_Plugins
 
-[JEditor](https://github.com/Integration-Automation/JEDITOR) 與
-[PyBreeze](https://github.com/Integration-Automation/PyBreeze) 的插件，也是它們 *插件 → Plugin Browser* 的預設來源。
+[JEditor](https://github.com/lightweight-editor/JEDITOR) 與
+[PyBreeze](https://github.com/Jeffrey-Automations/PyBreeze) 的插件，也是它們 *插件 → Plugin Browser* 的預設來源。
 
 <p align="center">
   <a href="../README.md">English</a> ·
@@ -17,7 +17,7 @@
 </p>
 
 怎麼寫插件（API、metadata、執行設定、載入規則）請看兩個編輯器共用的
-**[JEditor `PLUGIN_GUIDE.md`](https://github.com/Integration-Automation/JEDITOR/blob/main/PLUGIN_GUIDE.md)**。
+**[JEditor `PLUGIN_GUIDE.md`](https://github.com/lightweight-editor/JEDITOR/blob/main/PLUGIN_GUIDE.md)**。
 
 ## 插件清單
 
